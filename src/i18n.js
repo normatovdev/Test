@@ -1,0 +1,112 @@
+import i18n from "i18next";
+import { initReactI18next } from "react-i18next";
+
+i18n.use(initReactI18next).init({
+  resources: {
+    ru: {
+      translation: {
+        title: "Задачи",
+        today: "Сегодня",
+        placeholder: "Добавить новую задачу",
+        add: "Добавить",
+        empty: "Список пуст",
+        date: "Дек",
+        nav: {
+          home: "Главная",
+          users: "Пользователи",
+          profile: "Профиль",
+          login: "Вход",
+          register: "Регистрация",
+          logout: "Выйти",
+        },
+        auth: {
+          email: "Email",
+          password: "Пароль",
+          required: "Обязательное поле",
+          emailInvalid: "Введите корректный email",
+          passwordMin: "Пароль должен быть не короче 6 знаков",
+          registerTitle: "Регистрация",
+          registerButton: "Зарегистрироваться",
+          registerSuccess: "Регистрация прошла успешно! Теперь войдите.",
+          haveAccount: "Уже есть аккаунт?",
+          loginTitle: "Вход",
+          loginButton: "Войти",
+          noAccount: "Нет аккаунта?",
+          emailExists: "Такой email уже зарегистрирован",
+          wrongData: "Неверный email или пароль",
+          serverError: "Ошибка сервера, попробуйте позже",
+        },
+        users: {
+          title: "Пользователи",
+          loading: "Загрузка...",
+          error: "Не удалось загрузить",
+          retry: "Повторить",
+          userTitle: "Пользователь",
+          idFromUrl: "id из адреса:",
+          back: "Назад к списку",
+        },
+        profile: {
+          title: "Профиль",
+          hello: "Привет",
+          token: "Токен",
+        },
+      },
+    },
+    en: {
+      translation: {
+        title: "Tasks",
+        today: "Today",
+        placeholder: "Add a new task",
+        add: "Add",
+        empty: "List is empty",
+        date: "Dec",
+        nav: {
+          home: "Home",
+          users: "Users",
+          profile: "Profile",
+          login: "Login",
+          register: "Register",
+          logout: "Log out",
+        },
+        auth: {
+          email: "Email",
+          password: "Password",
+          required: "This field is required",
+          emailInvalid: "Enter a valid email",
+          passwordMin: "Password must be at least 6 characters",
+          registerTitle: "Register",
+          registerButton: "Sign up",
+          registerSuccess: "Registration successful! Now log in.",
+          haveAccount: "Already have an account?",
+          loginTitle: "Login",
+          loginButton: "Log in",
+          noAccount: "No account yet?",
+          emailExists: "This email is already registered",
+          wrongData: "Wrong email or password",
+          serverError: "Server error, try again later",
+        },
+        users: {
+          title: "Users",
+          loading: "Loading...",
+          error: "Failed to load",
+          retry: "Retry",
+          userTitle: "User",
+          idFromUrl: "id from the URL:",
+          back: "Back to the list",
+        },
+        profile: {
+          title: "Profile",
+          hello: "Hello",
+          token: "Token",
+        },
+      },
+    },
+  },
+  lng: localStorage.getItem("language") || "ru",
+  fallbackLng: "ru",
+  interpolation: {
+    escapeValue: false,
+  },
+});
+
+export default i18n;
